@@ -29,7 +29,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/yakovlev/Desktop/code/task_tracker/venv"
+set -gx VIRTUAL_ENV "/Users/yakovlev/work_space/Рабочий стол/code/task_tracker/venv"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH
